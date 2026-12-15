@@ -48,7 +48,7 @@ jobs:
           terraform-version: ~1.12.0
 
       - name: terraform validate
-        uses: Home-Office-Digital/core-cloud-workflow-terraform-actions/actions/validate@2f1e7a29dcbb7a9619698ab929cbb5b6a2dd0667 # 1.2.6
+        uses: Home-Office-Digital/core-cloud-workflow-terraform-actions/actions/validate@ed277dd7957a99f0674c3aeeb61624e9bbc312ad # 1.6.0
         with:
           terraform-version: ~1.12.0
 
